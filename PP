@@ -1,0 +1,40 @@
+<header>
+    <h1>Et après la licence ?</h1>
+    <p>Découvrez les débouchés et les parcours de nos anciens étudiants</p>
+</header>
+
+<section id="debouches">
+    <h2>Les débouchés</h2>
+    <div class="cards-container">
+        <div class="card" data-metier="consultant">
+            <h3>Consultant</h3>
+            <p>Secteur : Conseil</p>
+            <button class="voir-portrait">Voir un ancien</button>
+        </div>
+
+        <div class="card" data-metier="analyste">
+            <h3>Analyste</h3>
+            <p>Secteur : Data</p>
+            <button class="voir-portrait">Voir un ancien</button>
+        </div>
+    </div>
+</section>
+
+<section id="portraits">
+    <h2>Portraits d'anciens</h2>
+    <div class="portrait" data-metier="consultant">
+        <img src="sarah.jpg" alt="Sarah">
+        <h3>Sarah – Promo 2018</h3>
+        <p>Consultante chez XYZ</p>
+    </div>
+
+    <div class="portrait" data-metier="analyste">
+        <img src="mehdi.jpg" alt="Mehdi">
+        <h3>Mehdi – Promo 2020</h3>
+        <p>Data Analyst chez ABC</p>
+    </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
